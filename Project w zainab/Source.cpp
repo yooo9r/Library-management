@@ -204,4 +204,7 @@ int main()
 			cout << "Error, choose only from 1-5" << endl;
 		}
 	}
+
+
+	cout << "i love zainab" << endl;
 }
